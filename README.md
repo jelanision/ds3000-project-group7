@@ -1,2 +1,7 @@
-# ds3000-project-group7
-DS3000 Fall 2026 — Group 7 course project. Predicting concrete compressive strength using Dataset #2 (OpenML 44959), with data exploration, preprocessing, and regression model comparisons.
+# Concrete Strength Prediction
+
+Dataset: [OpenML 44959](https://www.openml.org/d/44959)
+
+Work in Colab and save the project notebook here. Coordinate edits so we don’t overwrite each other’s changes.
+
+Setup and run instructions will be added once the notebook is ready.
