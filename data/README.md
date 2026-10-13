@@ -4,7 +4,6 @@ This project uses the course-assigned Dataset #2: Concrete Compressive Strength.
 
 - **OpenML dataset ID:** 44959
 - **Source:** https://www.openml.org/d/44959
-- **Version inspected during preparation:** 7
 - **Target column:** `strength`
 - **Target unit:** MPa
 
