@@ -31,6 +31,7 @@ artifacts/
 report/                        # four-page IEEE report (source / PDF)
 ```
 
+<<<<<<< HEAD
 ## Commit naming convention
 
 Commits are tracked for individual marking, so keep messages consistent and descriptive:
@@ -62,6 +63,8 @@ docs(data): added download instructions
 chore(Group-7): pinned requirements versions
 ```
 
+=======
+>>>>>>> 08934ed9abd25cd8e8647124b061fc35993ba0cf
 ## Setup
 
 ```bash
