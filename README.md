@@ -31,6 +31,7 @@ artifacts/
 report/                        # four-page IEEE report (source / PDF)
 ```
 
+
 ## Commit naming convention
 
 Commits are tracked for individual marking, so keep messages consistent and descriptive:
