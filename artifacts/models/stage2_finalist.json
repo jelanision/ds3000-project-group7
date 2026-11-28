@@ -1,0 +1,40 @@
+{
+  "model": "XGBoost",
+  "configuration": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "n_estimators": 250,
+    "n_jobs": 1,
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "reg_lambda": 1.0,
+    "subsample": 0.8,
+    "tree_method": "hist"
+  },
+  "validation_rmse_mpa": 4.905551602493673,
+  "selected_split": "validation",
+  "seed": 42,
+  "csv_md5": "4e6fea6dc20aed7cc85f9a62ccc8a99e",
+  "split_sha256": "512b2f3db73e71a77a797df98f0e0fa262d6e576527586872e86aee1fbcddf52",
+  "feature_order": [
+    "cement",
+    "blast_furnace_slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_aggregate",
+    "fine_aggregate",
+    "age"
+  ],
+  "target": "strength",
+  "checkpoint": "stage2_finalist.joblib",
+  "python": "3.12.14",
+  "libraries": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  }
+}

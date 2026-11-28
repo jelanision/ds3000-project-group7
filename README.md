@@ -63,13 +63,24 @@ docs(data): added download instructions
 chore(Group-7): pinned requirements versions
 ```
 
-## Setup
+## Stage 2 setup and run order
+
+The Stage 2 checkpoint was run with Python 3.12.14.
+From the repository root, use a fresh Python environment and run:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 jupyter notebook DS3000_Project_Group07.ipynb
 ```
 
-We work in Colab and save the project notebook here. Coordinate edits so we don't overwrite each other's changes.
+1. Keep the original CSV at `data/raw/concrete_compressive_strength.csv` and the frozen indices at `data/splits/split_indices.json`.
+2. Open the root notebook and restart the kernel, then Run All. In Colab, use the repository root as the working directory and install its requirements first.
+3. Check Stage 2 Table A for seven validation results and confirm that the checkpoint smoke test passes on five validation rows.
 
-Exact run order, expected runtime and the final commit hash will be added once the notebook is complete.
+The verified local CPU run took 39 seconds for the notebook cells. Runtime varies by machine.
+The [integrated validation comparison](artifacts/results/stage2_comparison.csv),
+[XGBoost trials](artifacts/results/stage2_xgb_trials.csv) and
+[finalist manifest](artifacts/models/stage2_finalist.json) come from this run.
+The individual MLP and Random Forest trial files retain the contribution runs.
+Stage 2 uses the frozen validation set for model selection and reserves the test set for Stage 3.
+Use the commit containing this executed notebook as the Stage 2 checkpoint.
