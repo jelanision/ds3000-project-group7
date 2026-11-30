@@ -1,0 +1,9 @@
+Variable,Input,Predicted strength (MPa)
+Age (days),7.0,27.667261
+Age (days),14.0,37.2504
+Age (days),28.0,42.42268
+Age (days),56.0,54.30114
+Age (days),90.0,54.659466
+Water (kg/m³),162.45,47.189976
+Water (kg/m³),171.0,42.42268
+Water (kg/m³),179.55,36.38619

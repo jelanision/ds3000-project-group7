@@ -1,0 +1,27 @@
+{
+  "bundle_sha256": "83ccb15b075e2f7858de50570300d451e1d22b7f451e6c075784ccf1486a968e",
+  "csv_md5": "4e6fea6dc20aed7cc85f9a62ccc8a99e",
+  "split_sha256": "512b2f3db73e71a77a797df98f0e0fa262d6e576527586872e86aee1fbcddf52",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "finalist": "XGBoost",
+  "configuration": {
+    "n_estimators": 250,
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "n_jobs": 1
+  }
+}
