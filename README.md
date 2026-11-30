@@ -63,24 +63,18 @@ docs(data): added download instructions
 chore(Group-7): pinned requirements versions
 ```
 
-## Stage 2 setup and run order
+## Run the project notebook
 
-The Stage 2 checkpoint was run with Python 3.12.14.
-From the repository root, use a fresh Python environment and run:
+The checkpoint was verified with Python 3.12.14 and the versions in `requirements.txt`.
+From the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
 jupyter notebook DS3000_Project_Group07.ipynb
 ```
 
-1. Keep the original CSV at `data/raw/concrete_compressive_strength.csv` and the frozen indices at `data/splits/split_indices.json`.
-2. Open the root notebook and restart the kernel, then Run All. In Colab, use the repository root as the working directory and install its requirements first.
-3. Check Stage 2 Table A for seven validation results and confirm that the checkpoint smoke test passes on five validation rows.
+Open `DS3000_Project_Group07.ipynb` and choose **Restart Kernel and Run All Cells**. The notebook checks the original CSV, frozen indices and published Stage 2 XGBoost checkpoint. Stage 3 reconstructs the official results from the committed frozen-test predictions for all seven models. Keep the files in `artifacts/stage3/` alongside the notebook.
 
-The verified local CPU run took 39 seconds for the notebook cells. Runtime varies by machine.
-The [integrated validation comparison](artifacts/results/stage2_comparison.csv),
-[XGBoost trials](artifacts/results/stage2_xgb_trials.csv) and
-[finalist manifest](artifacts/models/stage2_finalist.json) come from this run.
-The individual MLP and Random Forest trial files retain the contribution runs.
-Stage 2 uses the frozen validation set for model selection and reserves the test set for Stage 3.
-Use the commit containing this executed notebook as the Stage 2 checkpoint.
+For the live demo, the code cell under **Live demo — replay final results** displays Tables T1, T2 and S1 and Figure E directly from the repository root. The saved-model smoke test uses five validation examples.
+
+The Stage 2 base is commit `af1c524`. Stage 3 used the same 206 held-out observations for every candidate.
