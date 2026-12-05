@@ -31,7 +31,6 @@ artifacts/
 report/                        # four-page IEEE report (source / PDF)
 ```
 
-
 ## Commit naming convention
 
 Commits are tracked for individual marking, so keep messages consistent and descriptive:
@@ -65,7 +64,8 @@ chore(Group-7): pinned requirements versions
 
 ## Run the project notebook
 
-The checkpoint was verified with Python 3.12.14 and the versions in `requirements.txt`.
+The checkpoint was verified with Python 3.12.14 and the versions in `requirements.txt`. A full notebook run takes about one minute in the verified local environment.
+
 From the repository root:
 
 ```bash
@@ -77,4 +77,4 @@ Open `DS3000_Project_Group07.ipynb` and choose **Restart Kernel and Run All Cell
 
 For the live demo, the code cell under **Live demo — replay final results** displays Tables T1, T2 and S1 and Figure E directly from the repository root. The saved-model smoke test uses five validation examples.
 
-The Stage 2 base is commit `af1c524`. Stage 3 used the same 206 held-out observations for every candidate.
+The evaluated [Stage 3 checkpoint](https://github.com/jelanision/ds3000-project-group7/commit/3c3e02c71a1f99c7232eb8d4fd4091171a911cfe) is `3c3e02c71a1f99c7232eb8d4fd4091171a911cfe`. Stage 3 used the same 206 held-out observations for every candidate.
